@@ -1,0 +1,15 @@
+target/
+logs/
+extent-report.html
+apache-maven-3.9.12/
+apache-maven-bin.zip
+check_pom.py
+.settings/
+.classpath
+.project
+.idea/
+*.class
+*.jar
+*.war
+*.ear
+bin/
